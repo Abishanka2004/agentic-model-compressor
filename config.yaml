@@ -1,0 +1,23 @@
+llm:
+  provider: groq
+  model: llama-3.1-8b-instant
+
+compression:
+  max_iterations: 4
+  default_accuracy_threshold: 0.02
+
+hardware_profiles:
+  default:
+    max_memory_mb: 4096
+    max_latency_ms: 500
+  raspberry_pi:
+    max_memory_mb: 512
+    max_latency_ms: 2000
+  jetson_nano:
+    max_memory_mb: 2048
+    max_latency_ms: 1000
+
+logging:
+  level: INFO
+  save_to_file: true
+  log_dir: logs/

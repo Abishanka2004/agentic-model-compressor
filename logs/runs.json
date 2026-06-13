@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2026-06-12T13:17:16.006483",
+    "model_path": "distilbert-base-uncased-finetuned-sst-2-english",
+    "user_constraint": "Must run on under 4GB RAM with less than 2% accuracy drop",
+    "constraints": {
+      "max_memory_mb": 4096,
+      "max_latency_ms": 500,
+      "max_accuracy_drop": 0.02
+    },
+    "compression_plan": [
+      "quantize_int8",
+      "prune_0.1"
+    ],
+    "strategy_reasoning": "starting conservatively with INT8 quantization and light pruning to minimize potential accuracy drop",
+    "iterations": 1,
+    "final_decision": "approved",
+    "results": {
+      "memory_mb": 91.0,
+      "latency_ms": 53.55,
+      "accuracy": 0.92,
+      "accuracy_drop": 0.0
+    },
+    "profile": {
+      "total_params": 66955010,
+      "original_memory_mb": 255.41
+    }
+  },
+  {
+    "timestamp": "2026-06-12T13:18:42.163731",
+    "model_path": "distilbert-base-uncased-finetuned-sst-2-english",
+    "user_constraint": "Must run on Raspberry Pi with less than 1% accuracy drop",
+    "constraints": {
+      "max_memory_mb": 512,
+      "max_latency_ms": 2000,
+      "max_accuracy_drop": 0.02
+    },
+    "compression_plan": [
+      "quantize_int8",
+      "prune_0.1"
+    ],
+    "strategy_reasoning": "starting conservatively with quantization and light pruning to minimize potential accuracy drop",
+    "iterations": 1,
+    "final_decision": "approved",
+    "results": {
+      "memory_mb": 91.0,
+      "latency_ms": 166.38,
+      "accuracy": 0.92,
+      "accuracy_drop": 0.0
+    },
+    "profile": {
+      "total_params": 66955010,
+      "original_memory_mb": 255.41
+    }
+  },
+  {
+    "timestamp": "2026-06-12T13:19:56.615764",
+    "model_path": "distilbert-base-uncased-finetuned-sst-2-english",
+    "user_constraint": "Must run under 2GB RAM with less than 3% accuracy drop",
+    "constraints": {
+      "max_memory_mb": 2048,
+      "max_latency_ms": 500,
+      "max_accuracy_drop": 0.02
+    },
+    "compression_plan": [
+      "quantize_int8",
+      "prune_0.1"
+    ],
+    "strategy_reasoning": "starting conservatively with INT8 quantization and light pruning to minimize potential accuracy drop",
+    "iterations": 1,
+    "final_decision": "approved",
+    "results": {
+      "memory_mb": 91.0,
+      "latency_ms": 72.87,
+      "accuracy": 0.92,
+      "accuracy_drop": 0.0
+    },
+    "profile": {
+      "total_params": 66955010,
+      "original_memory_mb": 255.41
+    }
+  },
+  {
+    "timestamp": "2026-06-12T13:27:25.496106",
+    "model_path": "prajjwal1/bert-tiny",
+    "user_constraint": "Must run under 500MB RAM with less than 2% accuracy drop",
+    "constraints": {
+      "max_memory_mb": 500,
+      "max_latency_ms": 500,
+      "max_accuracy_drop": 0.02
+    },
+    "compression_plan": [
+      "quantize_int8",
+      "prune_0.1"
+    ],
+    "strategy_reasoning": "starting conservatively with quantization and light pruning to minimize potential accuracy drop",
+    "iterations": 1,
+    "final_decision": "approved",
+    "results": {
+      "memory_mb": 15.16,
+      "latency_ms": 24.22,
+      "accuracy": 0.54,
+      "accuracy_drop": 0.0
+    },
+    "profile": {
+      "total_params": 4386178,
+      "original_memory_mb": 16.73
+    }
+  }
+]
